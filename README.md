@@ -14,4 +14,3 @@ A Nuxt.Js social platform based around clothes and fashion also inspired by Pint
 
 A visual presentation of things that I am capable of.
 
-<img src="line.svg" width="10vw" height="3vh">
